@@ -1,0 +1,40 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# macOS
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VS Code settings
+.vscode/
+
+# Python egg and build files
+*.egg-info/
+build/
+dist/
+
+# Log files
+*.log
+
+# Ollama model cache
+.ollama/
+
+# ChromaDB local storage
+chroma/
+
+# Environment variables
+.env

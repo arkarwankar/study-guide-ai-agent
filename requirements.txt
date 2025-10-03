@@ -1,0 +1,6 @@
+streamlit
+pandas
+sentence-transformers
+langchain
+chromadb
+ollama
